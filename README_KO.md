@@ -2,7 +2,7 @@
   <img src="assets/icon.png" width="112" height="112" alt="Pattern Cut">
 </p>
 <h1 align="center">Pattern Cut</h1>
-<p align="center">by <strong>MiAl</strong> · <a href="README.md">English</a> · <strong>한국어</strong></p>
+<p align="center">by <strong>MiAl</strong> · <a href="README.md">English</a> · <strong>한국어</strong> · <a href="CHANGELOG.md">버전별 개발 기록</a></p>
 <p align="center">OrcaSlicer에서 눕히거나 세워 둔 판재에 패턴을 타공합니다. 원본 모델은 그대로 유지됩니다.</p>
 <p align="center">
   <img src="https://img.shields.io/badge/version-v0.7.0%20Beta-137B69" alt="v0.7.0 Beta">

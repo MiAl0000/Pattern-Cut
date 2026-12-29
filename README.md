@@ -2,7 +2,7 @@
   <img src="assets/icon.png" width="112" height="112" alt="Pattern Cut">
 </p>
 <h1 align="center">Pattern Cut</h1>
-<p align="center">by <strong>MiAl</strong> · <strong>English</strong> · <a href="README_KO.md">한국어</a></p>
+<p align="center">by <strong>MiAl</strong> · <strong>English</strong> · <a href="README_KO.md">한국어</a> · <a href="CHANGELOG.md">Changelog</a></p>
 <p align="center">Perforate flat or upright panels in OrcaSlicer while keeping your original model intact.</p>
 <p align="center">
   <img src="https://img.shields.io/badge/version-v0.7.0%20Beta-137B69" alt="v0.7.0 Beta">
