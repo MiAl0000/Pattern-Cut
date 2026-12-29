@@ -9,7 +9,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-24282D" alt="AGPL-3.0-only"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/MiAl0000/Pattern-Cut/archive/431743c833e444422d28b71c13d57732a0ab72b0.zip"><img src="https://img.shields.io/badge/Download%20ZIP-137B69?style=for-the-badge" alt="Download ZIP"></a>
+  <a href="https://cloud.orcaslicer.com/p/5cc8733eae96"><img src="https://img.shields.io/badge/Subscribe%20on%20Orca%20Cloud-137B69?style=for-the-badge" alt="Subscribe on Orca Cloud"></a>
   <a href="https://github.com/MiAl0000/Pattern-Cut/issues/new"><img src="https://img.shields.io/badge/Report%20an%20issue-343B42?style=for-the-badge" alt="Report an issue"></a>
 </p>
 
@@ -26,9 +26,19 @@
 
 ## Installation and updates
 
-1. Before updating, export your settings as JSON.
-2. Download the ZIP above, extract it and open the folder inside. In OrcaSlicer, go to **File → Plugins**, click the arrow beside **Browse plugins** and choose **Install local plugin**.
-3. Select only `pattern_cut.py` and check **Activate**. Keep the filename unchanged and avoid duplicate installations.
+If you already use Pattern Cut, export your settings as JSON first. When switching to Orca Cloud, disable the local copy to avoid running the plugin twice.
+
+### Orca Cloud (recommended for Windows)
+
+1. Open [Pattern Cut on Orca Cloud](https://cloud.orcaslicer.com/p/5cc8733eae96), sign in and select **Subscribe**.
+2. Sign in to OrcaSlicer with the same account and open **File → Plugins**.
+3. If Pattern Cut is missing, click **Refresh**. Check **Activate** next to Pattern Cut.
+
+### Manual installation
+
+1. [Download the v0.7.0 Beta ZIP](https://github.com/MiAl0000/Pattern-Cut/archive/431743c833e444422d28b71c13d57732a0ab72b0.zip), extract it and open the folder inside.
+2. In OrcaSlicer, open **File → Plugins**, click the arrow beside **Browse plugins** and choose **Install local plugin**.
+3. Select only `pattern_cut.py` and check **Activate**. Keep the filename unchanged.
 4. Confirm v0.7.0 in settings. The configuration format is unchanged from v0.6.5.2 (schema 5).
 
 ## Quick start

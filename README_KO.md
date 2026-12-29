@@ -9,7 +9,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-24282D" alt="AGPL-3.0-only"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/MiAl0000/Pattern-Cut/archive/431743c833e444422d28b71c13d57732a0ab72b0.zip"><img src="https://img.shields.io/badge/ZIP%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-137B69?style=for-the-badge" alt="ZIP 다운로드"></a>
+  <a href="https://cloud.orcaslicer.com/p/5cc8733eae96"><img src="https://img.shields.io/badge/Orca%20Cloud%EC%97%90%EC%84%9C%20%EA%B5%AC%EB%8F%85%ED%95%98%EA%B8%B0-137B69?style=for-the-badge" alt="Orca Cloud에서 구독하기"></a>
   <a href="https://github.com/MiAl0000/Pattern-Cut/issues/new"><img src="https://img.shields.io/badge/%EC%98%A4%EB%A5%98%20%EC%A0%9C%EB%B3%B4-343B42?style=for-the-badge" alt="오류 제보"></a>
 </p>
 
@@ -26,10 +26,20 @@
 
 ## 설치와 업데이트
 
-1. 기존 버전이 있으면 먼저 패턴 설정을 JSON으로 내보내세요.
-2. 위에서 ZIP을 내려받아 압축을 풀고 내부 폴더를 여세요. OrcaSlicer에서 **File → Plugins → Browse plugins 옆 화살표 → Install local plugin**을 선택하세요.
-3. `pattern_cut.py`만 선택하고 **Activate**를 켜세요. 업데이트할 때는 같은 이름으로 교체하고 중복 설치를 피하세요.
-4. 설정창에서 v0.7.0을 확인하세요. v0.6.5.2와 동일한 설정 형식(schema 5)을 사용합니다.
+기존 사용자는 먼저 설정을 JSON으로 내보내세요. 로컬 설치에서 구독으로 전환할 때는 기존 플러그인을 비활성화해 중복 실행을 방지하세요.
+
+### Orca Cloud 구독 설치 (Windows 권장)
+
+1. [Orca Cloud에서 Pattern Cut 열기](https://cloud.orcaslicer.com/p/5cc8733eae96)를 눌러 로그인한 뒤 **Subscribe**를 선택하세요.
+2. OrcaSlicer에서 같은 계정으로 로그인하고 **File → Plugins**를 여세요.
+3. 목록에 Pattern Cut이 없으면 **Refresh**를 누르세요. Pattern Cut 옆의 **Activate**를 체크하세요.
+
+### 수동 설치
+
+1. [v0.7.0 베타 ZIP 다운로드](https://github.com/MiAl0000/Pattern-Cut/archive/431743c833e444422d28b71c13d57732a0ab72b0.zip) 후 압축을 풀고 내부 폴더를 여세요.
+2. OrcaSlicer에서 **File → Plugins**를 열고 **Browse plugins** 옆 화살표를 눌러 **Install local plugin**을 선택하세요.
+3. 파일명을 바꾸지 않고 `pattern_cut.py`만 선택한 뒤 **Activate**를 체크하세요.
+4. 설정창에서 v0.7.0을 확인하세요. 설정 형식은 v0.6.5.2와 동일합니다(스키마 5).
 
 ## 빠른 사용법
 
