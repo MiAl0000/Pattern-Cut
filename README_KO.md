@@ -1,17 +1,33 @@
-# Pattern Cut v0.7.0 Beta
+<p align="center">
+  <img src="assets/icon.png" width="112" height="112" alt="Pattern Cut">
+</p>
+<h1 align="center">Pattern Cut</h1>
+<p align="center">by <strong>MiAl</strong> · <a href="README.md">English</a> · <strong>한국어</strong></p>
+<p align="center">OrcaSlicer에서 눕히거나 세워 둔 판재에 패턴을 타공합니다. 원본 모델은 그대로 유지됩니다.</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/version-v0.7.0%20Beta-137B69" alt="v0.7.0 Beta">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-24282D" alt="AGPL-3.0-only"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MiAl0000/Pattern-Cut/archive/431743c833e444422d28b71c13d57732a0ab72b0.zip"><img src="https://img.shields.io/badge/ZIP%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-137B69?style=for-the-badge" alt="ZIP 다운로드"></a>
+  <a href="https://github.com/MiAl0000/Pattern-Cut/issues/new"><img src="https://img.shields.io/badge/%EC%98%A4%EB%A5%98%20%EC%A0%9C%EB%B3%B4-343B42?style=for-the-badge" alt="오류 제보"></a>
+</p>
 
-**MiAl · OrcaSlicer 평면·판재 타공 플러그인**
+## 주요 기능
 
-판재에 반복 패턴을 적용하거나 지정한 영역만 타공합니다. 사용자 이미지도 패턴으로 쓸 수 있습니다. 타공은 슬라이싱 단계에서 적용되며 원본 모델 파일은 유지됩니다.
+| 작업 | 설정 방법 |
+| --- | --- |
+| 패턴 반복 | 기본 패턴을 고르거나 이미지를 불러온 뒤 타일 크기와 회전 각도를 정합니다. |
+| 테두리 남기기 | 외곽 여백을 설정하거나 타공할 부분만 선택합니다. |
+| 뒷면 남기기 | 시작 면을 직접 선택하고 타공 깊이를 지정합니다. |
+| 여러 판재에 적용 | 전체 영역에는 하나의 패턴을 공유할 수 있습니다. 모델별로 다르게 적용하려면 패턴을 각각 추가합니다. |
 
-
-**실행 환경**  
-Python 3.12 이상, NumPy 1.26 이상입니다. Python 플러그인을 지원하는 OrcaSlicer 환경에서 사용하세요.
+**권장 환경** · Python 플러그인을 지원하는 OrcaSlicer 2.5.2를 권장합니다. 실행에는 Python 3.12 이상과 NumPy 1.26 이상이 필요합니다.
 
 ## 설치와 업데이트
 
 1. 기존 버전이 있으면 먼저 패턴 설정을 JSON으로 내보내세요.
-2. ZIP을 풀고 OrcaSlicer에서 **File → Plugins → Browse plugins 옆 화살표 → Install local plugin**을 선택하세요.
+2. 위에서 ZIP을 내려받아 압축을 풀고 내부 폴더를 여세요. OrcaSlicer에서 **File → Plugins → Browse plugins 옆 화살표 → Install local plugin**을 선택하세요.
 3. `pattern_cut.py`만 선택하고 **Activate**를 켜세요. 업데이트할 때는 같은 이름으로 교체하고 중복 설치를 피하세요.
 4. 설정창에서 v0.7.0을 확인하세요. v0.6.5.2와 동일한 설정 형식(schema 5)을 사용합니다.
 
@@ -21,13 +37,6 @@ Python 3.12 이상, NumPy 1.26 이상입니다. Python 플러그인을 지원하
 2. 02에서 타공 방향을 확인하세요. 깊이를 지정하려면 면을 직접 선택하세요. 기본 자동 방향은 모델별로 계산합니다.
 3. 영역과 외곽 여백을 확인하고 패턴과 타일 크기를 설정하세요. 배치 미리보기의 한 칸은 타일 한 장입니다.
 4. 설정을 저장한 뒤 다시 슬라이싱하세요. 원본 모델은 그대로 유지됩니다. 슬라이싱 미리보기에서 관통, 남은 두께, 연결 상태를 확인하세요.
-
-## v0.7.0 변경 사항
-
-- 다중 모델에 부분 타공, 제외 영역, 형상 타공 또는 여러 영역의 배열이 지정된 설정 파일은 적용하지 않습니다. 기존 편집 내용은 유지됩니다.
-- 미리보기 치수, 단일 모델로 돌아갈 때 복원하는 영역과 사용자 이미지의 흑백 임계값을 불러오기 전에 검사합니다.
-- 패턴을 추가한 뒤 미리보기 안내를 누르면 타공 대상을 선택할 수 있습니다. 모델을 지정하기 전에는 예시 판재를 표시하지 않습니다.
-- v0.6.5.2와 같은 타공 계산과 기본 패턴을 사용합니다.
 
 ## 사용 범위와 주의 사항
 
@@ -49,9 +58,16 @@ Python 3.12 이상, NumPy 1.26 이상입니다. Python 플러그인을 지원하
 - **Windows 11 실사용 검증** — 설치, 슬라이싱, 실제 출력까지 완료했습니다.
 - 이후 버전과의 호환성은 아직 확인하지 않았습니다.
 
+## v0.7.0 변경 사항
+
+- 다중 모델에 부분 타공, 제외 영역, 형상 타공 또는 여러 영역의 배열이 지정된 설정 파일은 적용하지 않습니다. 기존 편집 내용은 유지됩니다.
+- 미리보기 치수, 단일 모델로 돌아갈 때 복원하는 영역과 사용자 이미지의 흑백 임계값을 불러오기 전에 검사합니다.
+- 패턴을 추가한 뒤 미리보기 안내를 누르면 타공 대상을 선택할 수 있습니다. 모델을 지정하기 전에는 예시 판재를 표시하지 않습니다.
+- v0.6.5.2와 같은 타공 계산과 기본 패턴을 사용합니다.
+
 ## 오류 제보와 기여
 
-프로젝트 GitHub의 Issues에 운영체제, OrcaSlicer 버전, 재현 순서와 예상·실제 결과를 남겨 주세요. 가능하면 공개 가능한 예제와 슬라이싱 화면을 첨부하세요. 코드 개선은 변경 이유와 확인 방법을 적어 Pull Request로 제안해 주세요.
+[GitHub Issues](https://github.com/MiAl0000/Pattern-Cut/issues)에 운영체제, OrcaSlicer 버전, 재현 순서와 예상·실제 결과를 남겨 주세요. 가능하면 공개 가능한 예제와 슬라이싱 화면을 첨부하세요. 코드 개선은 변경 이유와 확인 방법을 적어 Pull Request로 제안해 주세요.
 
 ## 라이선스와 명칭
 

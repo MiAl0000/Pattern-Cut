@@ -1,16 +1,33 @@
-# Pattern Cut v0.7.0 Beta
+<p align="center">
+  <img src="assets/icon.png" width="112" height="112" alt="Pattern Cut">
+</p>
+<h1 align="center">Pattern Cut</h1>
+<p align="center">by <strong>MiAl</strong> · <strong>English</strong> · <a href="README_KO.md">한국어</a></p>
+<p align="center">Perforate flat or upright panels in OrcaSlicer while keeping your original model intact.</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/version-v0.7.0%20Beta-137B69" alt="v0.7.0 Beta">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-24282D" alt="AGPL-3.0-only"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MiAl0000/Pattern-Cut/archive/431743c833e444422d28b71c13d57732a0ab72b0.zip"><img src="https://img.shields.io/badge/Download%20ZIP-137B69?style=for-the-badge" alt="Download ZIP"></a>
+  <a href="https://github.com/MiAl0000/Pattern-Cut/issues/new"><img src="https://img.shields.io/badge/Report%20an%20issue-343B42?style=for-the-badge" alt="Report an issue"></a>
+</p>
 
-**MiAl · Panel perforation for OrcaSlicer** · [한국어](README_KO.md)
+## Choose a pattern and where to cut
 
-Apply a repeating pattern or a custom image to a flat or upright panel. Choose the whole panel or a selected area. Pattern Cut changes the slices and leaves the source model file intact.
+| Task | How to do it |
+| --- | --- |
+| Repeat a pattern | Choose a preset or load an image, then set tile size and rotation. |
+| Keep a solid border | Set edge margins or limit the pattern to a selected area. |
+| Leave material on the back | Select the entry face and specify a cut depth. |
+| Work with several panels | Use a shared pattern for whole panels or add a separate pattern per object. |
 
-**Requirements**  
-Use an OrcaSlicer build with Python plugin support. The script declares Python 3.12+ and NumPy 1.26+.
+**Recommended** · OrcaSlicer 2.5.2 with Python plugin support. The plugin requires Python 3.12+ and NumPy 1.26+.
 
 ## Installation and updates
 
 1. Before updating, export your settings as JSON.
-2. Extract the ZIP. In OrcaSlicer, go to **File → Plugins**, click the arrow beside **Browse plugins** and choose **Install local plugin**.
+2. Download the ZIP above, extract it and open the folder inside. In OrcaSlicer, go to **File → Plugins**, click the arrow beside **Browse plugins** and choose **Install local plugin**.
 3. Select only `pattern_cut.py` and check **Activate**. Keep the filename unchanged and avoid duplicate installations.
 4. Confirm v0.7.0 in settings. The configuration format is unchanged from v0.6.5.2 (schema 5).
 
@@ -20,13 +37,6 @@ Use an OrcaSlicer build with Python plugin support. The script declares Python 3
 2. Check the cutting direction in section 02. Automatic direction is calculated per object. Select an entry face manually to limit cut depth.
 3. Choose the area, margins, pattern and tile size. Each layout cell represents one tile.
 4. Save and slice again. Check holes, remaining thickness, narrow sections and layer connections in the sliced preview before printing.
-
-## Changes in v0.7.0
-
-- Import rejects multi-object settings that include partial cuts, exclusions, shape cuts or area arrays. Existing edits are preserved.
-- Import checks preview dimensions, the saved single-object area and custom image thresholds.
-- Click the preview prompt to select a target. No sample panel appears before selection.
-- The cutting engine and built-in patterns are unchanged from v0.6.5.2.
 
 ## Working with models
 
@@ -48,9 +58,16 @@ Use an OrcaSlicer build with Python plugin support. The script declares Python 3
 - **Tested on Windows 11** — Installation, slicing and a physical print were completed successfully.
 - Compatibility with later OrcaSlicer versions has not been verified.
 
+## Changes in v0.7.0
+
+- Import rejects multi-object settings that include partial cuts, exclusions, shape cuts or area arrays. Existing edits are preserved.
+- Import checks preview dimensions, the saved single-object area and custom image thresholds.
+- Click the preview prompt to select a target. No sample panel appears before selection.
+- The cutting engine and built-in patterns are unchanged from v0.6.5.2.
+
 ## Feedback and contributions
 
-Report issues through the project's GitHub Issues. Include your operating system, OrcaSlicer version, reproduction steps, and expected and actual results. A shareable example and sliced preview help. For pull requests, explain the change and how you tested it.
+Report issues through [GitHub Issues](https://github.com/MiAl0000/Pattern-Cut/issues). Include your operating system, OrcaSlicer version, reproduction steps, and expected and actual results. A shareable example and sliced preview help. For pull requests, explain the change and how you tested it.
 
 ## License and branding
 
